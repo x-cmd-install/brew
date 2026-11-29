@@ -14,13 +14,13 @@ x install brew
 
 ## Code insight
 
-Total: **346,994** lines of code across **2610** files in the top 5 languages.
+Total: **347,082** lines of code across **2611** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 321,728 | 33,680 | 60,295 | 2481 |
+| Ruby | 321,810 | 33,686 | 60,298 | 2482 |
 | Json | 12,060 | 0 | 2 | 32 |
-| Sh | 5,085 | 760 | 717 | 52 |
+| Sh | 5,091 | 763 | 718 | 52 |
 | Yaml | 3,573 | 110 | 408 | 43 |
 | Fish | 2,129 | 57 | 346 | 2 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `7.0.17` (2026-11-27)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-28
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 50,462 · **Forks**: 11,456 · **Open issues**: 5,452 · **Contributors**: 1,184
+- **Stars**: 50,472 · **Forks**: 11,459 · **Open issues**: 5,452 · **Contributors**: 1,184
 
 ## Totals (cumulative)
 
-- **Releases**: 531 · **Merged PRs**: 16204 · **Open PRs**: 17 · **Closed issues**: 5452 · **Open issues**: 0 · **Commits**: 54266
+- **Releases**: 531 · **Merged PRs**: 16208 · **Open PRs**: 19 · **Closed issues**: 5452 · **Open issues**: 0 · **Commits**: 54274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 6 | 334 | 16 | 61 | 0 | 863 |
-| last60d | 2026-09-29 | 10 | 527 | 16 | 105 | 0 | 1306 |
-| 90d | 2026-08-30 | 20 | 849 | 17 | 165 | 0 | 2052 |
-| last180d | 2026-06-01 | 42 | 1760 | 17 | 351 | 0 | 4398 |
-| 360d | 2025-12-03 | 69 | 2744 | 17 | 538 | 0 | 6981 |
-| last720d | 2024-12-08 | 100 | 4427 | 17 | 897 | 0 | 11319 |
+| 30d | 2026-10-30 | 6 | 325 | 18 | 61 | 0 | 639 |
+| last60d | 2026-09-30 | 10 | 523 | 18 | 102 | 0 | 1213 |
+| 90d | 2026-08-31 | 20 | 849 | 19 | 162 | 0 | 1754 |
+| last180d | 2026-06-02 | 42 | 1755 | 19 | 351 | 0 | 4202 |
+| 360d | 2025-12-04 | 69 | 2743 | 19 | 538 | 0 | 6923 |
+| last720d | 2024-12-09 | 100 | 4431 | 19 | 894 | 0 | 11310 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for brew lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:11:03Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T06:43:21Z._
