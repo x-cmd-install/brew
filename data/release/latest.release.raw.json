@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 156704993,
       "digest": "sha256:d53ad2c9b14c3731d25c92c743062c4f336a542a203d2c6f41559e5ddc5cd3b4",
-      "download_count": 15609,
+      "download_count": 20070,
       "created_at": "2026-12-02T17:12:00Z",
       "updated_at": "2026-12-02T17:12:09Z",
       "browser_download_url": "https://github.com/Homebrew/brew/releases/download/7.0.19/Homebrew.pkg"
