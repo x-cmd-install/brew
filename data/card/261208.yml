@@ -1,0 +1,204 @@
+about:
+  description: "🍺 The Package Manager for Everywhere"
+  license: BSD-2-Clause
+  homepage: https://brew.sh
+  head: a90e60b
+  archived: false
+  latestVersion: "7.0.20"
+  latestRelease: "7.0.20"
+  latestPrerelease: ""
+  collectedAt: 2026-12-08T10:30:52Z
+timeline:
+  created: 2016-03-06
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-07
+  lastRelease: 2026-12-07
+  lastPrerelease: 
+popularity:
+  star: 50535
+  watcher: 747
+  fork: 11466
+  release: 534
+  contributor: 1190
+  pullRequest: 18503
+  issue: 5459
+language:
+  Ruby: 13265747
+  Shell: 449934
+  Roff: 155659
+  HTML: 34776
+  Dockerfile: 6794
+  Rich Text Format: 5075
+  Python: 1551
+  CMake: 840
+  Objective-C: 822
+  PostScript: 485
+totalBytes: 13921683
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 8
+    mergedPR: 302
+    openPR: 8
+    closedIssue: 54
+    openIssue: 0
+    commit: 680
+  last60d:
+    since: 2026-10-09
+    release: 11
+    mergedPR: 556
+    openPR: 8
+    closedIssue: 98
+    openIssue: 0
+    commit: 1342
+  last90d:
+    since: 2026-09-09
+    release: 21
+    mergedPR: 768
+    openPR: 9
+    closedIssue: 155
+    openIssue: 0
+    commit: 1797
+  last180d:
+    since: 2026-06-11
+    release: 44
+    mergedPR: 1729
+    openPR: 9
+    closedIssue: 325
+    openIssue: 0
+    commit: 4190
+  last360d:
+    since: 2025-12-13
+    release: 71
+    mergedPR: 2787
+    openPR: 9
+    closedIssue: 538
+    openIssue: 0
+    commit: 7019
+  last720d:
+    since: 2024-12-18
+    release: 100
+    mergedPR: 4486
+    openPR: 9
+    closedIssue: 895
+    openIssue: 0
+    commit: 11468
+total:
+  release: 534
+  mergedPR: 16295
+  openPR: 9
+  closedIssue: 5459
+  openIssue: 0
+  commit: 54503
+---
+path: /home/runner/.x-repo/github.com/Homebrew/brew
+collectedAt: 2026-12-08T10:31:11Z
+loc:
+  Ruby:
+    code: 325976
+    comments: 33902
+    blanks: 61105
+    files: 2486
+  Json:
+    code: 12040
+    comments: 0
+    blanks: 2
+    files: 33
+  Sh:
+    code: 4886
+    comments: 690
+    blanks: 682
+    files: 51
+  Yaml:
+    code: 3614
+    comments: 110
+    blanks: 412
+    files: 43
+  Fish:
+    code: 2142
+    comments: 57
+    blanks: 348
+    files: 2
+  Bash:
+    code: 1009
+    comments: 162
+    blanks: 179
+    files: 21
+  RubyHtml:
+    code: 938
+    comments: 0
+    blanks: 127
+    files: 8
+  Html:
+    code: 175
+    comments: 0
+    blanks: 4
+    files: 2
+  Dockerfile:
+    code: 113
+    comments: 26
+    blanks: 13
+    files: 2
+  Rakefile:
+    code: 71
+    comments: 1
+    blanks: 9
+    files: 1
+  Python:
+    code: 36
+    comments: 3
+    blanks: 4
+    files: 1
+  Xml:
+    code: 30
+    comments: 0
+    blanks: 2
+    files: 1
+  ObjectiveC:
+    code: 18
+    comments: 1
+    blanks: 2
+    files: 1
+  CMake:
+    code: 11
+    comments: 3
+    blanks: 4
+    files: 1
+  Ini:
+    code: 9
+    comments: 0
+    blanks: 4
+    files: 1
+  Zsh:
+    code: 8
+    comments: 3
+    blanks: 2
+    files: 1
+  Toml:
+    code: 7
+    comments: 0
+    blanks: 1
+    files: 1
+  Svg:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 13791
+    blanks: 6427
+    files: 108
+  Text:
+    code: 0
+    comments: 201
+    blanks: 17
+    files: 7
+total:
+  code: 352280
+  comments: 49070
+  blanks: 69463
+  files: 2772
+---
+
+---
