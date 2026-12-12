@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 159396279,
       "digest": "sha256:e202a560faad3b2e81c734789dccdfd7bd60f511eff15861d9e9c4464cce773b",
-      "download_count": 357,
+      "download_count": 5559,
       "created_at": "2026-12-11T12:59:30Z",
       "updated_at": "2026-12-11T12:59:36Z",
       "browser_download_url": "https://github.com/Homebrew/brew/releases/download/7.0.21/Homebrew.pkg"
@@ -78,14 +78,14 @@
   "body": "<!-- Release notes generated using configuration in .github/release.yml at main -->\r\n\r\n## What's Changed\r\n* bump: show resource livecheck errors by @p-linnane in https://github.com/Homebrew/brew/pull/24935\r\n* Fix GCC specs that GCC older than 11 rejects by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24946\r\n* Read archive filenames from the download response by @andrew in https://github.com/Homebrew/brew/pull/24928\r\n* Reuse Go module version lookups in brew bundle by @andrew in https://github.com/Homebrew/brew/pull/24929\r\n* Avoid crate downloads during bundle checks by @andrew in https://github.com/Homebrew/brew/pull/24930\r\n* Reuse PyPI source archives confirmed by pip by @andrew in https://github.com/Homebrew/brew/pull/24931\r\n* bundle/exec: preserve PATH-like env var values by @ken3ypa in https://github.com/Homebrew/brew/pull/24951\r\n* Promote 22 specs to `typed: true` or `strict` by @dduugg in https://github.com/Homebrew/brew/pull/24954\r\n* docs: mention network access in reproducible builds doc by @alebcay in https://github.com/Homebrew/brew/pull/24945\r\n* Scope UnreferencedLet to example groups by @dduugg in https://github.com/Homebrew/brew/pull/24952\r\n* bump: remove downloads after preparing each bump by @bevanjkay in https://github.com/Homebrew/brew/pull/24949\r\n* Make install steps DSL a `BasicObject` by @dduugg in https://github.com/Homebrew/brew/pull/24955\r\n* doctor: restore duplicate formula/cask warnings by @hyuraku in https://github.com/Homebrew/brew/pull/24947\r\n* autoremove: show how to restore removed formulae by @hyuraku in https://github.com/Homebrew/brew/pull/24964\r\n* Use a Git credential helper for bump remotes by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24969\r\n* cask: check dependencies after queued download by @capric98 in https://github.com/Homebrew/brew/pull/24966\r\n* Preserve tap trust during dry runs by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24970\r\n* doctor: name conflicts that block `brew link` by @hyuraku in https://github.com/Homebrew/brew/pull/24968\r\n\r\n## New Contributors\r\n* @ken3ypa made their first contribution in https://github.com/Homebrew/brew/pull/24951\r\n* @capric98 made their first contribution in https://github.com/Homebrew/brew/pull/24966\r\n\r\n**Full Changelog**: https://github.com/Homebrew/brew/compare/7.0.20...7.0.21",
   "reactions": {
     "url": "https://api.github.com/repos/Homebrew/brew/releases/478189599/reactions",
-    "total_count": 2,
-    "+1": 2,
+    "total_count": 10,
+    "+1": 7,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 0,
-    "rocket": 0,
+    "heart": 1,
+    "rocket": 2,
     "eyes": 0
   },
   "mentions_count": 9
