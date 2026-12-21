@@ -14,11 +14,11 @@ x install brew
 
 ## Code insight
 
-Total: **358,316** lines of code across **2812** files in the top 5 languages.
+Total: **358,340** lines of code across **2812** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 332,843 | 34,242 | 65,185 | 2681 |
+| Ruby | 332,867 | 34,243 | 65,189 | 2681 |
 | Json | 12,181 | 0 | 2 | 34 |
 | Sh | 4,899 | 693 | 682 | 51 |
 | Yaml | 3,783 | 122 | 434 | 44 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 50,631 · **Forks**: 11,482 · **Open issues**: 5,479 · **Contributors**: 1,195
+- **Stars**: 50,636 · **Forks**: 11,482 · **Open issues**: 5,479 · **Contributors**: 1,195
 
 ## Totals (cumulative)
 
-- **Releases**: 535 · **Merged PRs**: 16390 · **Open PRs**: 9 · **Closed issues**: 5479 · **Open issues**: 0 · **Commits**: 54733
+- **Releases**: 535 · **Merged PRs**: 16391 · **Open PRs**: 19 · **Closed issues**: 5479 · **Open issues**: 0 · **Commits**: 54735
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 6 | 263 | 8 | 47 | 0 | 502 |
-| last60d | 2026-10-21 | 11 | 571 | 9 | 99 | 0 | 1363 |
-| 90d | 2026-09-21 | 17 | 755 | 9 | 145 | 0 | 1796 |
-| last180d | 2026-06-23 | 41 | 1702 | 9 | 298 | 0 | 4166 |
-| 360d | 2025-12-25 | 70 | 2819 | 9 | 546 | 0 | 7099 |
-| last720d | 2024-12-30 | 100 | 4538 | 9 | 910 | 0 | 11573 |
+| 30d | 2026-11-21 | 6 | 255 | 18 | 45 | 0 | 504 |
+| last60d | 2026-10-22 | 11 | 564 | 19 | 96 | 0 | 1365 |
+| 90d | 2026-09-22 | 15 | 752 | 19 | 141 | 0 | 1798 |
+| last180d | 2026-06-24 | 41 | 1697 | 19 | 297 | 0 | 4168 |
+| 360d | 2025-12-26 | 70 | 2816 | 19 | 545 | 0 | 7101 |
+| last720d | 2024-12-31 | 100 | 4536 | 19 | 909 | 0 | 11567 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for brew lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:28:13Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:54:08Z._
