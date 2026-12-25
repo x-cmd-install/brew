@@ -14,14 +14,14 @@ x install brew
 
 ## Code insight
 
-Total: **360,212** lines of code across **2818** files in the top 5 languages.
+Total: **360,661** lines of code across **2823** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 334,758 | 34,449 | 65,725 | 2687 |
+| Ruby | 335,247 | 34,502 | 65,937 | 2693 |
 | Json | 12,181 | 0 | 2 | 34 |
-| Sh | 4,872 | 700 | 687 | 51 |
-| Yaml | 3,791 | 123 | 436 | 44 |
+| Sh | 4,876 | 700 | 687 | 51 |
+| Yaml | 3,747 | 122 | 430 | 43 |
 | Fish | 2,137 | 57 | 346 | 2 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 50,627 · **Forks**: 11,473 · **Open issues**: 5,481 · **Contributors**: 1,197
+- **Stars**: 50,635 · **Forks**: 11,473 · **Open issues**: 5,482 · **Contributors**: 1,197
 
 ## Totals (cumulative)
 
-- **Releases**: 536 · **Merged PRs**: 16434 · **Open PRs**: 18 · **Closed issues**: 5481 · **Open issues**: 0 · **Commits**: 54828
+- **Releases**: 536 · **Merged PRs**: 16455 · **Open PRs**: 16 · **Closed issues**: 5482 · **Open issues**: 0 · **Commits**: 54871
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 6 | 272 | 17 | 35 | 0 | 597 |
-| last60d | 2026-10-25 | 12 | 586 | 18 | 95 | 0 | 1458 |
-| 90d | 2026-09-25 | 16 | 781 | 18 | 138 | 0 | 1891 |
-| last180d | 2026-06-27 | 40 | 1721 | 18 | 293 | 0 | 4261 |
-| 360d | 2025-12-29 | 71 | 2852 | 18 | 545 | 0 | 7194 |
-| last720d | 2025-01-03 | 100 | 4573 | 18 | 908 | 0 | 11642 |
+| 30d | 2026-11-25 | 6 | 280 | 15 | 33 | 0 | 640 |
+| last60d | 2026-10-26 | 12 | 603 | 16 | 94 | 0 | 1501 |
+| 90d | 2026-09-26 | 16 | 797 | 16 | 139 | 0 | 1934 |
+| last180d | 2026-06-28 | 40 | 1740 | 16 | 293 | 0 | 4304 |
+| 360d | 2025-12-30 | 70 | 2872 | 16 | 544 | 0 | 7237 |
+| last720d | 2025-01-04 | 100 | 4591 | 16 | 907 | 0 | 11682 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for brew lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:36:12Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:23:37Z._
