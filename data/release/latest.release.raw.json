@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Homebrew/brew/releases/500989029",
-  "assets_url": "https://api.github.com/repos/Homebrew/brew/releases/500989029/assets",
-  "upload_url": "https://uploads.github.com/repos/Homebrew/brew/releases/500989029/assets{?name,label}",
-  "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.23",
-  "id": 500989029,
+  "url": "https://api.github.com/repos/Homebrew/brew/releases/502497498",
+  "assets_url": "https://api.github.com/repos/Homebrew/brew/releases/502497498/assets",
+  "upload_url": "https://uploads.github.com/repos/Homebrew/brew/releases/502497498/assets{?name,label}",
+  "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.24",
+  "id": 502497498,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAyxcHc4d3Hxl",
-  "tag_name": "7.0.23",
+  "node_id": "RE_kwDOAyxcHc4d84Da",
+  "tag_name": "7.0.24",
   "target_commitish": "main",
-  "name": "7.0.23",
+  "name": "7.0.24",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-28T11:12:51Z",
-  "updated_at": "2026-12-28T14:30:02Z",
-  "published_at": "2026-12-28T14:30:02Z",
+  "created_at": "2026-12-29T11:07:47Z",
+  "updated_at": "2026-12-29T14:21:32Z",
+  "published_at": "2026-12-29T14:21:32Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/Homebrew/brew/releases/assets/958943278",
-      "id": 958943278,
-      "node_id": "RA_kwDOAyxcHc45KFAu",
+      "url": "https://api.github.com/repos/Homebrew/brew/releases/assets/965512604",
+      "id": 965512604,
+      "node_id": "RA_kwDOAyxcHc45jI2c",
       "name": "Homebrew.pkg",
       "label": "",
       "uploader": {
@@ -65,28 +65,28 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 164782107,
-      "digest": "sha256:29eee03b68ddb42bac6cb7ae153ed813fd13218b07135ca854c92e5aa17ea582",
-      "download_count": 4485,
-      "created_at": "2026-12-28T14:26:10Z",
-      "updated_at": "2026-12-28T14:26:33Z",
-      "browser_download_url": "https://github.com/Homebrew/brew/releases/download/7.0.23/Homebrew.pkg"
+      "size": 166854170,
+      "digest": "sha256:db76c6a829d564b5cb6bcb3e75d0692f7d5c45080f508526be39ecf43c7a259c",
+      "download_count": 5634,
+      "created_at": "2026-12-29T14:18:43Z",
+      "updated_at": "2026-12-29T14:19:04Z",
+      "browser_download_url": "https://github.com/Homebrew/brew/releases/download/7.0.24/Homebrew.pkg"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/Homebrew/brew/tarball/7.0.23",
-  "zipball_url": "https://api.github.com/repos/Homebrew/brew/zipball/7.0.23",
-  "body": "<!-- Release notes generated using configuration in .github/release.yml at main -->\r\n\r\n## What's Changed\r\n* Fix Sorbet LSP go-to paths from the repository root by @dduugg in https://github.com/Homebrew/brew/pull/25091\r\n* unpack_strategy/tar: support `.tzst` extension by @botantony in https://github.com/Homebrew/brew/pull/25098\r\n* Correct reviewer in stale approval docs by @p-linnane in https://github.com/Homebrew/brew/pull/25102\r\n* Stub API in public tap visibility test by @p-linnane in https://github.com/Homebrew/brew/pull/25103\r\n* Add cop for unsupported platform checksums by @bevanjkay in https://github.com/Homebrew/brew/pull/25094\r\n* formula_installer: keep unlinked dependencies unlinked by @HaraldNordgren in https://github.com/Homebrew/brew/pull/25100\r\n* Count clean CodeRabbit reviews for approval by @p-linnane in https://github.com/Homebrew/brew/pull/25104\r\n* Use a local repository in the SVN remote test by @p-linnane in https://github.com/Homebrew/brew/pull/25105\r\n* Preview trust changes in `brew bundle cleanup` by @p-linnane in https://github.com/Homebrew/brew/pull/25110\r\n* Fix misleading command advice by @p-linnane in https://github.com/Homebrew/brew/pull/25111\r\n* Make command output clearer and more direct by @p-linnane in https://github.com/Homebrew/brew/pull/25112\r\n* Fix unsafe `brew doctor` advice by @p-linnane in https://github.com/Homebrew/brew/pull/25109\r\n* Clarify help text and documentation by @p-linnane in https://github.com/Homebrew/brew/pull/25113\r\n* Reword jokes and asides in code comments by @p-linnane in https://github.com/Homebrew/brew/pull/25115\r\n* Remove exclamation marks from messages by @p-linnane in https://github.com/Homebrew/brew/pull/25116\r\n* bundle add: start new entries on a new line by @leaneiro in https://github.com/Homebrew/brew/pull/25118\r\n* Reinstall casks with invalid installed JSON by @p-linnane in https://github.com/Homebrew/brew/pull/25114\r\n* Leave uninstalled gems off the load path by @aliromman in https://github.com/Homebrew/brew/pull/25090\r\n* search: treat formulae and casks alike, tighten install suggestions by @HaraldNordgren in https://github.com/Homebrew/brew/pull/25081\r\n* Extend recognised CPUs to correctly map levels by @SMillerDev in https://github.com/Homebrew/brew/pull/25106\r\n* pin: warn when a sibling formula is linked instead by @HaraldNordgren in https://github.com/Homebrew/brew/pull/25108\r\n* pr-pull: check replays against the pull request by @p-linnane in https://github.com/Homebrew/brew/pull/25089\r\n* Hand gh tokens to Enterprise clones by @florinungur in https://github.com/Homebrew/brew/pull/25097\r\n* fetch: skip hook on unsupported OS by @daeho-ro in https://github.com/Homebrew/brew/pull/25084\r\n* formula_installer: keep `installed_on_request` by @hyuraku in https://github.com/Homebrew/brew/pull/25126\r\n* Speed up package metadata reads by @aliromman in https://github.com/Homebrew/brew/pull/25123\r\n* Make `utils/gem_setup.rb` `typed: strict` by @dduugg in https://github.com/Homebrew/brew/pull/25129\r\n* Keep default prefixes in `brew prof` by @dduugg in https://github.com/Homebrew/brew/pull/25128\r\n* Uninstall casks with invalid installed JSON by @p-linnane in https://github.com/Homebrew/brew/pull/25122\r\n* Escape GitHub Actions annotation properties by @p-linnane in https://github.com/Homebrew/brew/pull/25131\r\n* Enable InternalAffairs cops for custom RuboCops by @dduugg in https://github.com/Homebrew/brew/pull/25099\r\n* Keep GHSA identifier casing in advisories by @p-linnane in https://github.com/Homebrew/brew/pull/25132\r\n* Infer RuboCop node pattern types in RBIs by @dduugg in https://github.com/Homebrew/brew/pull/25121\r\n* Report each finished download once by @dduugg in https://github.com/Homebrew/brew/pull/25137\r\n* Load rarely used code on demand by @aliromman in https://github.com/Homebrew/brew/pull/25138\r\n* bump: accept case fixes and arch splits by @bevanjkay in https://github.com/Homebrew/brew/pull/25107\r\n* Verify attestations for developers by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25024\r\n* Avoid nested sandboxing for macOS `staff` users by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25146\r\n* Skip equivalent taps in trust change preview by @p-linnane in https://github.com/Homebrew/brew/pull/25139\r\n* Verify each download that shares a file by @dduugg in https://github.com/Homebrew/brew/pull/25133\r\n* Uninstall renamed casks from the right tap by @p-linnane in https://github.com/Homebrew/brew/pull/25141\r\n* Refuse to uninstall renamed cask dependencies by @p-linnane in https://github.com/Homebrew/brew/pull/25136\r\n* Define major software distributions for forks by @p-linnane in https://github.com/Homebrew/brew/pull/25101\r\n* Share curl 8.14 retry version with Ruby by @p-linnane in https://github.com/Homebrew/brew/pull/25147\r\n* Remove stale PR approval workflow by @p-linnane in https://github.com/Homebrew/brew/pull/25148\r\n* vulns: fix CVSS v4.0 severities shown as UNKNOWN by @HaraldNordgren in https://github.com/Homebrew/brew/pull/25144\r\n* Infer `Forwardable` types in RBIs by @dduugg in https://github.com/Homebrew/brew/pull/25135\r\n* Skip early filename lookup for cask downloads by @dduugg in https://github.com/Homebrew/brew/pull/25130\r\n* Restore exclamation marks in errors by @p-linnane in https://github.com/Homebrew/brew/pull/25151\r\n* Check cask conflicts in one place by @p-linnane in https://github.com/Homebrew/brew/pull/25152\r\n* Give more specific advice in messages and help by @p-linnane in https://github.com/Homebrew/brew/pull/25150\r\n* Leave other taps' casks alone in renames by @p-linnane in https://github.com/Homebrew/brew/pull/25153\r\n* Restore the default RuboCop block length limit by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25145\r\n* Respect release cooldowns in cask version audits by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25149\r\n* Type RSpec expectations and message chains by @dduugg in https://github.com/Homebrew/brew/pull/25158\r\n* Handle failed OCI schema downloads by @p-linnane in https://github.com/Homebrew/brew/pull/25160\r\n* reinstall, uninstall: fail for pinned packages by @hyuraku in https://github.com/Homebrew/brew/pull/25142\r\n* vulns: fix warnings running together by @HaraldNordgren in https://github.com/Homebrew/brew/pull/25143\r\n* Verify attestations by default by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25025\r\n* extend/os/mac/dependency_collector: use typed: strict by @Arrkkkk in https://github.com/Homebrew/brew/pull/25125\r\n* bundle: fail when a batched install fails by @hyuraku in https://github.com/Homebrew/brew/pull/25164\r\n* Track package sources in staging and receipts by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25167\r\n* Prefer `if blank?` over `unless present?` by @dduugg in https://github.com/Homebrew/brew/pull/25170\r\n* Fix false cask quit warnings and missed reopens by @florinungur in https://github.com/Homebrew/brew/pull/25175\r\n* Fix and trim generated gem RBIs by @dduugg in https://github.com/Homebrew/brew/pull/25173\r\n* Speed up `brew uses --recursive` by @aliromman in https://github.com/Homebrew/brew/pull/25159\r\n* Type path constants with `Pathname.new` by @dduugg in https://github.com/Homebrew/brew/pull/25169\r\n* Fix and reject `String` and `Pathname` comparisons by @dduugg in https://github.com/Homebrew/brew/pull/25171\r\n* bundle: match full cask names in the skip list by @Anksharskarp in https://github.com/Homebrew/brew/pull/25172\r\n* bundle: keep extension package managers by @hyuraku in https://github.com/Homebrew/brew/pull/25174\r\n* Type RuboCop nodes and cops in `upstream.rbi` by @dduugg in https://github.com/Homebrew/brew/pull/25184\r\n* Sync `Homebrew/Presence` with `Rails/Presence` by @dduugg in https://github.com/Homebrew/brew/pull/25185\r\n* Explain why Homebrew limits release cooldowns by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25155\r\n* Keep unrelated gem updates out of pull requests by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25154\r\n* Restore the default RuboCop class length limit by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25157\r\n* Run the OCI manifest validation test offline by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25183\r\n* Type `Cask#tap` and `Args#tap` by @dduugg in https://github.com/Homebrew/brew/pull/25186\r\n* Type `Formula#resources` and other delegators by @dduugg in https://github.com/Homebrew/brew/pull/25187\r\n* Type more RSpec and RuboCop spec methods by @dduugg in https://github.com/Homebrew/brew/pull/25188\r\n* command-not-found: look up only the command name by @hyuraku in https://github.com/Homebrew/brew/pull/25189\r\n* livecheck_spec: avoid downloading API data by @hyuraku in https://github.com/Homebrew/brew/pull/25190\r\n* Keep patches when updating Python resources by @p-linnane in https://github.com/Homebrew/brew/pull/25191\r\n* Resolve `livecheck` references to untapped core by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25181\r\n* Detect build prefixes in embedded assignments by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25166\r\n* autoremove: also remove older versions of unneeded formulae by @HaraldNordgren in https://github.com/Homebrew/brew/pull/25168\r\n* Relax RuboCop length limits for related code by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25194\r\n* Keep download messages off piped stdout by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25199\r\n* Keep patches when updating Perl resources by @p-linnane in https://github.com/Homebrew/brew/pull/25200\r\n* Lower RuboCop complexity and method size limits by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25195\r\n* Install `pip` once when bootstrapping CPython by @dduugg in https://github.com/Homebrew/brew/pull/25201\r\n* formula_installer: stop on Ctrl-C in post-install by @hyuraku in https://github.com/Homebrew/brew/pull/25207\r\n* Lower both RuboCop complexity limits to 40 by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25203\r\n* autoremove: also remove versions under old names and aliases by @HaraldNordgren in https://github.com/Homebrew/brew/pull/25202\r\n* update-reset: reject unknown options by @krehel in https://github.com/Homebrew/brew/pull/25204\r\n* Test private methods via public ones by @dduugg in https://github.com/Homebrew/brew/pull/25206\r\n* Skip unused style checks in cask audits by @bevanjkay in https://github.com/Homebrew/brew/pull/25209\r\n* Add more CPU versions for matching by @SMillerDev in https://github.com/Homebrew/brew/pull/25127\r\n\r\n## New Contributors\r\n* @leaneiro made their first contribution in https://github.com/Homebrew/brew/pull/25118\r\n* @florinungur made their first contribution in https://github.com/Homebrew/brew/pull/25097\r\n* @Arrkkkk made their first contribution in https://github.com/Homebrew/brew/pull/25125\r\n* @Anksharskarp made their first contribution in https://github.com/Homebrew/brew/pull/25172\r\n\r\n**Full Changelog**: https://github.com/Homebrew/brew/compare/7.0.22...7.0.23",
+  "tarball_url": "https://api.github.com/repos/Homebrew/brew/tarball/7.0.24",
+  "zipball_url": "https://api.github.com/repos/Homebrew/brew/zipball/7.0.24",
+  "body": "<!-- Release notes generated using configuration in .github/release.yml at main -->\r\n\r\n## What's Changed\r\n* Publish attestations for tap bottles by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25026\r\n* Verify attestations of tap bottles by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25027\r\n* bundle env: export HOMEBREW_INSIDE_BUNDLE by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25211\r\n* Defer cask and API loads in Ruby commands by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25215\r\n* Speed up PR and merge queue checks by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25212\r\n* formula: use native Swift build system by @chenrui333 in https://github.com/Homebrew/brew/pull/25218\r\n* Reduce dependency overhead and defer queue imports by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25213\r\n* Keep bottle verification working after cleanup by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/25227\r\n* Use bottle flags for ARM Linux source builds by @p-linnane in https://github.com/Homebrew/brew/pull/25222\r\n* Sort subcommands explicitly by @p-linnane in https://github.com/Homebrew/brew/pull/25223\r\n* cleaner: remove cached gems by @Moisan in https://github.com/Homebrew/brew/pull/25225\r\n* service: run interval services after a reboot by @hyuraku in https://github.com/Homebrew/brew/pull/25226\r\n* Speed up `brew uses --include-build` by @aliromman in https://github.com/Homebrew/brew/pull/25208\r\n\r\n\r\n**Full Changelog**: https://github.com/Homebrew/brew/compare/7.0.23...7.0.24",
   "reactions": {
-    "url": "https://api.github.com/repos/Homebrew/brew/releases/500989029/reactions",
+    "url": "https://api.github.com/repos/Homebrew/brew/releases/502497498/reactions",
     "total_count": 7,
-    "+1": 1,
+    "+1": 3,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 1,
-    "rocket": 4,
-    "eyes": 1
+    "heart": 2,
+    "rocket": 0,
+    "eyes": 2
   },
-  "mentions_count": 15
+  "mentions_count": 6
 }
