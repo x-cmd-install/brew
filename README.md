@@ -14,14 +14,14 @@ x install brew
 
 ## Code insight
 
-Total: **397,620** lines of code across **3249** files in the top 5 languages.
+Total: **399,030** lines of code across **3256** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 371,617 | 35,979 | 74,247 | 3112 |
+| Ruby | 373,002 | 36,036 | 74,608 | 3119 |
 | Json | 12,624 | 0 | 2 | 41 |
 | Sh | 4,880 | 700 | 687 | 51 |
-| Yaml | 3,863 | 147 | 433 | 43 |
+| Yaml | 3,887 | 149 | 436 | 43 |
 | Fish | 2,139 | 57 | 346 | 2 |
 
 ## OpenSSF Scorecard
@@ -42,34 +42,34 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `7.0.24` (2026-12-29)
-- **Last commit**: 2026-12-31
+- **Latest**: `7.0.25` (2026-12-31)
+- **Last commit**: 2027-01-01
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 50,682 · **Forks**: 11,480 · **Open issues**: 5,494 · **Contributors**: 1,200
+- **Stars**: 50,702 · **Forks**: 11,478 · **Open issues**: 5,497 · **Contributors**: 1,201
 
 ## Totals (cumulative)
 
-- **Releases**: 538 · **Merged PRs**: 16545 · **Open PRs**: 11 · **Closed issues**: 5494 · **Open issues**: 0 · **Commits**: 55085
+- **Releases**: 539 · **Merged PRs**: 16563 · **Open PRs**: 16 · **Closed issues**: 5497 · **Open issues**: 0 · **Commits**: 55127
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 6 | 311 | 9 | 37 | 0 | 672 |
-| last60d | 2026-11-01 | 13 | 638 | 11 | 100 | 0 | 1518 |
-| 90d | 2026-10-02 | 17 | 849 | 11 | 140 | 0 | 2057 |
-| last180d | 2026-07-04 | 41 | 1795 | 11 | 295 | 0 | 4370 |
-| 360d | 2026-01-05 | 72 | 2951 | 11 | 553 | 0 | 7397 |
-| last720d | 2025-01-10 | 100 | 4652 | 11 | 911 | 0 | 11828 |
+| 30d | 2026-12-02 | 7 | 315 | 14 | 39 | 0 | 714 |
+| last60d | 2026-11-02 | 14 | 641 | 16 | 102 | 0 | 1560 |
+| 90d | 2026-10-03 | 18 | 863 | 16 | 142 | 0 | 2099 |
+| last180d | 2026-07-05 | 42 | 1796 | 16 | 295 | 0 | 4412 |
+| 360d | 2026-01-06 | 72 | 2966 | 16 | 554 | 0 | 7439 |
+| last720d | 2025-01-11 | 100 | 4667 | 16 | 913 | 0 | 11862 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [Homebrew.pkg](https://github.com/Homebrew/brew/releases/download/7.0.24/Homebrew.pkg) | 159.1 MiB | `other` |
+| [Homebrew.pkg](https://github.com/Homebrew/brew/releases/download/7.0.25/Homebrew.pkg) | 160.9 MiB | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for brew lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:45:59Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:05:37Z._
